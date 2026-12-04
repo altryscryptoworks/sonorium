@@ -8,11 +8,11 @@ These Terms of Use ("Terms") govern your use of the Sonorium mobile application 
 
 You may use the App only in compliance with applicable law and these Terms. You must not misuse the App; interfere with its operation or security; attempt to gain unauthorized access; reverse engineer it except where law permits; or use it for unlawful, fraudulent, or harmful activity.
 
-## 2. Your use of audio and content
+## 2. Audio and listening safety
 
-You are responsible for ensuring that your use of the App and any content you access, import, create, or share through it complies with applicable law and the rights of others. Do not use the App to infringe copyright, privacy, publicity, or other rights.
+The App generates tones, binaural beats, noise, and ambient soundscapes for listening. Experiences vary, and the App is not medical advice or treatment. Do not use it while driving or operating machinery. Listen at a comfortable volume and stop if you experience discomfort.
 
-Unless we expressly state otherwise, the App does not grant you ownership of third-party content or permission to reproduce, distribute, perform, or otherwise use it outside the permissions granted by its owner or applicable law.
+Headphones are recommended for binaural beat perception. The App does not guarantee a particular result for sleep, relaxation, or focus.
 
 ## 3. Third-party services
 
